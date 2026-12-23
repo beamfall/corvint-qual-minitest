@@ -1,3 +1,7 @@
+> **Unaffiliated test copy.** This is a copy of [Shopify/ruby-lsp](https://github.com/Shopify/ruby-lsp) at commit `0caadc14962232ac1d1440f8a296fc8d8c29feeb`,
+> kept by Beamfall only to test [Corvint](https://github.com/beamfall/corvint). Beamfall is not affiliated with or
+> endorsed by the project. Please use the original repository for code, issues and contributions.
+
 <p align="center">
   <img alt="Ruby LSP logo" width="200" src="vscode/icon.png" />
 </p>
